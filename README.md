@@ -50,7 +50,7 @@ We compared our local prediction records with the submitted files and confirmed 
 └── requirements.txt
 ```
 
-> Adjust this section to match your actual repository layout.
+
 
 ## Usage
 
@@ -69,7 +69,7 @@ python scripts/generate_highlights.py
 python scripts/generate_titles.py
 ```
 
-> Replace the commands above with your actual scripts. You will also need API access or credentials for the models used.
+
 
 ## Limitations
 
