@@ -79,4 +79,4 @@ Our evaluation relies on a single automatic metric (ROUGE-L F1), which captures 
 
 ## Contact
 
-THINKIR Team: sn24ms237@iiserkol.ac.in
+THINKIR Team: Sambudhha Neogi (sn24ms237@iiserkol.ac.in)
